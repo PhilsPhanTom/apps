@@ -1,0 +1,25 @@
+name: Materialize icons
+on:
+  push:
+    branches: [main]
+    paths:
+      - "dad-jokes/*.b64"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  decode:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode PNG icons and commit
+        run: |
+          set -euo pipefail
+          base64 -d dad-jokes/apple-touch-icon-180.b64 > dad-jokes/apple-touch-icon-180.png
+          base64 -d dad-jokes/app-icon-1024.b64 > dad-jokes/app-icon-1024.png
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dad-jokes/apple-touch-icon-180.png dad-jokes/app-icon-1024.png
+          git rm -f dad-jokes/apple-touch-icon-180.b64 dad-jokes/app-icon-1024.b64
+          git commit -m "Add decoded Dad Jokes icons"
+          git push
