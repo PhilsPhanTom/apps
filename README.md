@@ -1,2 +1,15 @@
-# apps
-Home-screen wrappers for personal web apps
+# Apps
+
+Home-screen wrappers for personal web apps. Each folder is a small static page you can add to an iPhone Home Screen with a custom icon, then open full-screen.
+
+## Dad Jokes
+
+https://philsphantom.github.io/apps/dad-jokes/
+
+On iPhone: open that link in Safari, tap Share, then Add to Home Screen. After that, launch it from the icon, not from Safari.
+
+The page is a full-screen wrapper around the live Dad Jokes app. If a phone is signed into several Google accounts, the embedded app can hit a Google account-redirect 404. A private Safari tab, or staying signed into one Google account, avoids it. The app also works when opened signed out.
+
+## GitHub Pages
+
+This site is meant to be served from the `main` branch root. If the Pages URL is not live yet, enable Pages in the repo settings: source Deploy from a branch, branch `main`, folder `/ (root)`.

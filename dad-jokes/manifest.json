@@ -1,0 +1,20 @@
+{
+  "name": "Dad Jokes",
+  "short_name": "Dad Jokes",
+  "display": "standalone",
+  "start_url": ".",
+  "theme_color": "#FFF8E8",
+  "background_color": "#FFF8E8",
+  "icons": [
+    {
+      "src": "apple-touch-icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "app-icon-1024.png",
+      "sizes": "1024x1024",
+      "type": "image/png"
+    }
+  ]
+}
